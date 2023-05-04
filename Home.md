@@ -1,2 +1,8 @@
-# Team details
-Hayden.
+<h1>TEAM INFORMATION
+
+|Sl.No|Name|SRN |photo|
+|-----|----|----|-----|
+|1.|Mohammed Owais|02FE22BCS052||
+|2.|Shreya miskin|02FE22BCS125||
+|3.|Shreya H.S|02FE22BCS127||
+|4.|Hayden hunshal|02FE22BEC030||
