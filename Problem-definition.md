@@ -3,7 +3,7 @@
 
 <h2>1.1 Question and answer
 
-                     Table 1: Questions and answers
+                    Table 1: Questions and answers
 |Sl.no|Question|Answer| Objective / Function / Constraint|
 |-----|--------|------|----------------------------------|
 |1.|Should the machine be user friendly?|yes|Objective|
@@ -81,7 +81,7 @@
 
 <h2>Problem Definition version 1.3:-
 
-<h3>Design a automatic elevator that is capable of transporting people vertically upward and downward and should be able to hold the people and should also have automatic door closing and opening , that should be able to support the old and disabled people. 
+<h3>Design a automatic elevator that is capable of transporting people vertically upward and downward and should be able to hold the people and should also have automatic door closing and opening , that should be able to support the old and disabled people.
 
 
 
