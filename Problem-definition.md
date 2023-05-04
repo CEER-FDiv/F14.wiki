@@ -62,6 +62,7 @@
 |6.|should accomadate people to travel up and down using the machine|
 
 <h2>Problem Definition version 1.2:-
+<h3>Machine should consist door sensor,weight sensor and emergency siren/alarm button to prevent risk.
 
 <h3>1.5 Establish Functions
 
@@ -77,6 +78,10 @@
 |4.|voice control , Automatic door sensors|
 |5.|handrails to support the disabled and aged people|
 |6.|Door open for long period of time|
+
+<h2>Problem Definition version 1.3:-
+
+<h3>Design a automatic elevator that is capable of transporting people vertically upward and downward and should be able to hold the people and should also have automatic door closing and opening , that should be able to support the old and disabled people. 
 
 
 
