@@ -2,7 +2,7 @@
 
 |Sl.No|Name|SRN |photo|
 |-----|----|----|-----|
-|1.|Mohammed Owais|02FE22BCS052|<img src=|
+|1.|Mohammed Owais|02FE22BCS052|<img src="https://github.com/CEER-FDiv/F14/blob/079eeaa9eabb08be2759a53641455352fa1e7ce9/WhatsApp%20Image%202023-05-06%20at%2016.08.27.jpg" width = 200 length = 200>|
 |2.|Shreya miskin|02FE22BCS125|<img src="" height =100 width = 100>|
 |3.|Shreya H.S|02FE22BCS127||
 |4.|Hayden hunshal|02FE22BEC030||
