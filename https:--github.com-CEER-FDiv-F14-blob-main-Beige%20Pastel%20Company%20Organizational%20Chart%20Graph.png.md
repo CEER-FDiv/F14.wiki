@@ -1,1 +1,0 @@
-https://github.com/CEER-FDiv/F14/blob/main/Beige%20Pastel%20Company%20Organizational%20Chart%20Graph.png
